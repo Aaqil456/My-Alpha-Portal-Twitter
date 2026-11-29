@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-28T16:41:38.092284",
+    "timestamp": "2026-11-29T06:19:33.786965",
     "messages": [
         {
             "source": "twitter",
@@ -6855,6 +6855,20 @@
             "message_id": "2126656273747951869",
             "photos": [
                 "https://pbs.twimg.com/media/HYNmm5bbQAAbCJ4.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83e\udd14The situation of $WLFI looks similar to $FTT situation\n\n\ud83d\udc40Both Used their token as collateral to borrow\n\ud83d\udc65They relied on projects and lending infrastructure closely connected to their own team\n\n\ud83e\udd14Do u want to make money with same strategy?\n\n\ud83d\udc47Steps\n\ud83e\ude99Launch ur token\n\ud83c\udfe6Launch a https://t.co/msu9jNc5DV",
+            "translated_text": "\ud83e\udd14Situasi $WLFI nampak macam situasi $FTT\n\ud83d\udc40Kedua-duanya guna token mereka sebagai cagaran untuk pinjam\n\ud83d\udc65Mereka bergantung pada projek dan infrastruktur pinjaman yang sangat berkait rapat dengan pasukan mereka sendiri\n\ud83e\udd14Nak buat duit ke dengan strategi yang sama?\n\ud83d\udc47Ini caranya:\n\ud83e\ude99Lancarkan token anda\n\ud83c\udfe6Lancarkan https://t.co/msu9jNc5DV",
+            "date": "Sun Nov 29 04:47:13 +0000 2026",
+            "message_id": "2126900766346805290",
+            "photos": [
+                "https://pbs.twimg.com/media/HYRE2fza0AEBJl5.jpg",
+                "https://pbs.twimg.com/media/HYRE217asAAaoBv.jpg"
             ]
         }
     ]
