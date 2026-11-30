@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-29T16:48:05.568273",
+    "timestamp": "2026-11-30T20:56:07.477934",
     "messages": [
         {
             "source": "twitter",
@@ -6883,6 +6883,19 @@
             "photos": [
                 "https://pbs.twimg.com/media/HYSve_naoAIm3qb.jpg",
                 "https://pbs.twimg.com/media/HYSvfVrbQAAbCnb.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\ude01Just claimed $440 $GRVT\n\n\ud83e\ude82 @grvt_io Airdrop 2nd unlock claim is live\n\n\ud83d\udd17 https://t.co/TrgkccPMCP\n\u2705Login &amp; claim\n\ud83d\udcf8Post ur screenshot\n\n\ud83d\udcb5 $GRVT - $0.096\n\ud83d\udcc6Next unlock - 30, March 2027\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/Tuwm9QAIq3",
+            "translated_text": "\ud83d\ude01Baru je claim $440 $GRVT\n\n\ud83e\ude82 Airdrop @grvt_io untuk unlock kedua dah boleh claim\n\n\ud83d\udd17 https://t.co/TrgkccPMCP\n\u2705Login &amp; claim\n\ud83d\udcf8Post screenshot korang\n\n\ud83d\udcb5 $GRVT - $0.096\n\ud83d\udcc6Unlock seterusnya - 30 Mac 2027\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/Tuwm9QAIq3",
+            "date": "Mon Nov 30 14:29:59 +0000 2026",
+            "message_id": "2127409814947139687",
+            "photos": [
+                "https://pbs.twimg.com/media/HYYT8wPaMAAfI4-.jpg"
             ]
         }
     ]
