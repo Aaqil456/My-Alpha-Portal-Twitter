@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-03T17:56:14.653347",
+    "timestamp": "2026-12-05T06:42:47.861814",
     "messages": [
         {
             "source": "twitter",
@@ -6919,6 +6919,19 @@
             "date": "Thu Dec 03 13:36:50 +0000 2026",
             "message_id": "2128483599435665654",
             "photos": []
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udfe2Buy Fear, sell Greed\n\ud83e\udd37As simple as that\n\n\u2705Time to spot accumulate\n\n\ud83d\udcc9 $BTC - $44K\n\ud83d\udcc9 $ETH - $1400\n\ud83d\udcc9 $SOL - $57\n\ud83d\udcc9 $BNB - $430\n\n\ud83e\udd14Agreed?\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/5HjpSgaPsc",
+            "translated_text": "\ud83d\udfe2Beli masa takut, jual masa tamak\n\ud83e\udd37Senang je macam tu\n\n\u2705Masanya untuk kumpul sikit-sikit\n\n\ud83d\udcc9 $BTC - $44K\n\ud83d\udcc9 $ETH - $1400\n\ud83d\udcc9 $SOL - $57\n\ud83d\udcc9 $BNB - $430\n\n\ud83e\udd14Setuju tak?\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/5HjpSgaPsc",
+            "date": "Sat Dec 05 04:20:18 +0000 2026",
+            "message_id": "2129068318770466869",
+            "photos": [
+                "https://pbs.twimg.com/media/HYv4WQfbMAAWmK-.jpg"
+            ]
         }
     ]
 }
