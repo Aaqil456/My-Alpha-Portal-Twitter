@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-06T06:30:06.645634",
+    "timestamp": "2026-12-06T16:52:52.009492",
     "messages": [
         {
             "source": "twitter",
@@ -6945,6 +6945,19 @@
             "photos": [
                 "https://pbs.twimg.com/media/HY1Ef35bIAEEWnE.jpg",
                 "https://pbs.twimg.com/media/HY1EgPqbwAAKxTK.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udea8 @ethereumfndn announced that BN254 should now be considered insecure\n\n\u274cMost Ethereum applications remain unaffected\n\n\u26a0\ufe0fTornado Cash users, Withdraw funds over the coming weeks\n\ud83d\ude09I'm sure non of u using this dapp\n\n\u2705Ethereum L1, ETH &amp; tokens in normal wallets remain safe, No https://t.co/451A34Dr3L",
+            "translated_text": "\ud83d\udea8 @ethereumfndn umumkan yang BN254 sekarang ni dah tak selamat digunakan\n\n\u274c Kebanyakan aplikasi Ethereum tak terjejas\n\n\u26a0\ufe0f Pengguna Tornado Cash, Sila keluarkan dana dalam minggu-minggu ni\n\ud83d\ude09 Saya pasti tak ada sesiapa antara korang yang guna dapp ni\n\n\u2705 Ethereum L1, ETH &amp; token dalam wallet biasa kekal selamat, No https://t.co/451A34Dr3L",
+            "date": "Sun Dec 06 15:57:14 +0000 2026",
+            "message_id": "2129606096180703738",
+            "photos": [
+                "https://pbs.twimg.com/media/HY3hdIfbcAAQpft.jpg"
             ]
         }
     ]
