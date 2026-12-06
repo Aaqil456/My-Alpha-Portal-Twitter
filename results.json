@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-05T06:42:47.861814",
+    "timestamp": "2026-12-06T06:30:06.645634",
     "messages": [
         {
             "source": "twitter",
@@ -6931,6 +6931,20 @@
             "message_id": "2129068318770466869",
             "photos": [
                 "https://pbs.twimg.com/media/HYv4WQfbMAAWmK-.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\ude02 2 most awaited projects delay TGE and finally decided to TGE in Dec 2026\n\n\u2620\ufe0fAnd December 2026... https://t.co/1jQywrjohm",
+            "translated_text": "\ud83d\ude02 2 projek yang paling dinanti-nantikan tunda TGE dan akhirnya buat keputusan untuk TGE pada Disember 2026\n\n\u2620\ufe0fDan Disember 2026... https://t.co/1jQywrjohm",
+            "date": "Sun Dec 06 04:31:30 +0000 2026",
+            "message_id": "2129433525803962409",
+            "photos": [
+                "https://pbs.twimg.com/media/HY1Ef35bIAEEWnE.jpg",
+                "https://pbs.twimg.com/media/HY1EgPqbwAAKxTK.jpg"
             ]
         }
     ]
