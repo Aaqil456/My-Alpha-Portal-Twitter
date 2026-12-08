@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-07T21:31:12.969291",
+    "timestamp": "2026-12-08T10:17:01.294811",
     "messages": [
         {
             "source": "twitter",
@@ -6984,6 +6984,19 @@
             "date": "Mon Dec 07 08:32:05 +0000 2026",
             "message_id": "2129856458590433334",
             "photos": []
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udca5 @arcus_xyz new RWA trading Campaign is live\n\n\ud83d\ude09If u r trading on @arcus_xyz u must check this to earn additional rewards\n\n\ud83c\udf81Total rewards - $20K &amp; 20K Arcus Points\n\ud83d\udcb0PnL contest - 50% pool\n\ud83d\udcb0Volume contest - 50% pool\n\n\ud83d\uddd3\ufe0fDuration - 7 Dec to 21 Dec\n\n\ud83d\udc47Steps\n\ud83d\udd17 https://t.co/oXuAtypJPj",
+            "translated_text": "Kempen dagangan RWA baru dari @arcus_xyz sudah bermula\n\nKalau anda sedang berdagang di @arcus_xyz, anda kena tengok ni untuk dapatkan ganjaran tambahan\n\nJumlah ganjaran - $20K &amp; 20K Arcus Points\nPeraduan PnL - 50% kolam ganjaran\nPeraduan Volume - 50% kolam ganjaran\n\nTempoh - 7 Disember hingga 21 Disember\n\nLangkah-langkah\nhttps://t.co/oXuAtypJPj",
+            "date": "Tue Dec 08 04:49:03 +0000 2026",
+            "message_id": "2130162720343470567",
+            "photos": [
+                "https://pbs.twimg.com/media/HY_bs3HagAAoV5z.jpg"
+            ]
         }
     ]
 }
