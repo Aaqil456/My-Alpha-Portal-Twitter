@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-13T12:19:34.494446",
+    "timestamp": "2026-12-16T03:32:25.504759",
     "messages": [
         {
             "source": "twitter",
@@ -7022,6 +7022,19 @@
             "message_id": "2132030301715222617",
             "photos": [
                 "https://pbs.twimg.com/media/HZZ-QYvbAAA_mzC.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83e\udd37We have 2 major TGE in 15 days &amp; this is how market is looking right now\n\n\ud83e\udd1eHope it will be recovered by then https://t.co/TRw0oLQxzv",
+            "translated_text": "\ud83e\udd37Kita ada 2 TGE besar dalam masa 15 hari &amp; begini keadaan Update Pasaran sekarang\n\n\ud83e\udd1eHarap-harap semuanya pulih masa tu nanti https://t.co/TRw0oLQxzv",
+            "date": "Tue Dec 15 08:41:58 +0000 2026",
+            "message_id": "2132758048963977317",
+            "photos": [
+                "https://pbs.twimg.com/media/HZkUHZDacAA4Ff1.jpg"
             ]
         }
     ]
