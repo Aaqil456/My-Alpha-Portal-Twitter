@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-16T18:43:02.650633",
+    "timestamp": "2026-12-17T05:04:34.039292",
     "messages": [
         {
             "source": "twitter",
@@ -7048,6 +7048,19 @@
             "message_id": "2133234192825958807",
             "photos": [
                 "https://pbs.twimg.com/media/HZrFMMraAAA63oQ.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udca5 @inkonchain tokenomics revealed\n\n\ud83d\udcc5TGE - Q1 2027\n\n\ud83e\ude99 $INK\n\ud83e\ude99Total supply - 1B\n\ud83e\ude99Ecosystem - 500M\n\ud83e\ude99Public sale - 30M\n\n\ud83e\udd14Mostly ecosystem allocation go to community &amp; to projects distributed to their users\n\n\ud83d\ude01So mostly token sale on @legiondotcc x @krakenfx\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/aOvXzT28aB",
+            "translated_text": "\ud83d\udca5 Tokenomics @inkonchain dah diumumkan\n\n\ud83d\udcc5TGE - Suku Pertama 2027\n\n\ud83e\ude99 $INK\n\ud83e\ude99Jumlah bekalan - 1B\n\ud83e\ude99Ekosistem - 500M\n\ud83e\ude99Jualan awam - 30M\n\n\ud83e\udd14Kebanyakan bajet ekosistem untuk komuniti &amp; projek yang diagihkan kepada pengguna mereka\n\n\ud83d\ude01Jadi kebanyakan jualan token kat @legiondotcc x @krakenfx\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/aOvXzT28aB",
+            "date": "Thu Dec 17 02:37:42 +0000 2026",
+            "message_id": "2133391155564089424",
+            "photos": [
+                "https://pbs.twimg.com/media/HZtT8iUbkAARXeP.jpg"
             ]
         }
     ]
