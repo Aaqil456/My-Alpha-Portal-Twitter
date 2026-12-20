@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-19T13:55:14.119655",
+    "timestamp": "2026-12-20T14:09:32.696784",
     "messages": [
         {
             "source": "twitter",
@@ -7113,6 +7113,20 @@
             "message_id": "2134266067275133295",
             "photos": [
                 "https://pbs.twimg.com/media/HZ5vrCZbsAEeenb.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udcc510 days, 2 TGE\n\n\ud83e\udd14Will they TGE or another postpone?\n\ud83d\udc47Let me know\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/akuKH1Lf1T",
+            "translated_text": "\ud83d\udcc5 10 hari, 2 TGE\n\n\ud83e\udd14 Agaknya jadi TGE atau tangguh lagi?\n\ud83d\udc47 Cuba kongsi pendapat anda\n\n\ud83d\udc99 Like\n\ud83d\udd01 RT https://t.co/akuKH1Lf1T",
+            "date": "Sun Dec 20 12:32:03 +0000 2026",
+            "message_id": "2134627892420374930",
+            "photos": [
+                "https://pbs.twimg.com/media/HZ-4vozboAA2k6U.jpg",
+                "https://pbs.twimg.com/media/HZ-4wGqacAAXprw.jpg"
             ]
         }
     ]
