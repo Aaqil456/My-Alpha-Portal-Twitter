@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-20T14:09:32.696784",
+    "timestamp": "2026-12-21T04:40:10.610371",
     "messages": [
         {
             "source": "twitter",
@@ -7127,6 +7127,19 @@
             "photos": [
                 "https://pbs.twimg.com/media/HZ-4vozboAA2k6U.jpg",
                 "https://pbs.twimg.com/media/HZ-4wGqacAAXprw.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83e\udd14Will $BTC dump if Satoshi's dormant coins suddenly move?\n\n\ud83d\udc47I think\n\n\ud83d\udfe2If Satoshi publicly confirms the movement, it could trigger a pump\n\n\ud83d\udd34If there's no confirmation, the initial reaction could be panic\n\ud83e\udd16People may suspect an AI powered wallet hack &amp; expect a massive dump https://t.co/0ORRLkH2ZU",
+            "translated_text": "\ud83e\udd14Adakah $BTC akan jatuh kalau syiling Satoshi yang lama tidur tiba-tiba bergerak?\n\n\ud83d\udc47Saya rasa\n\n\ud83d\udfe2Kalau Satoshi sahkan pergerakan tu secara terbuka, ia mungkin boleh naikkan harga\n\n\ud83d\udd34Kalau tak ada pengesahan, reaksi awal mungkin panik\n\ud83e\udd16Orang ramai mungkin syak dompet itu digodam AI &amp; jangka kejatuhan besar https://t.co/0ORRLkH2ZU",
+            "date": "Mon Dec 21 03:30:50 +0000 2026",
+            "message_id": "2134854076441768312",
+            "photos": [
+                "https://pbs.twimg.com/media/HaCGdytawAAv-zw.jpg"
             ]
         }
     ]
