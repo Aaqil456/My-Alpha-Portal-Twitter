@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-21T17:41:01.067509",
+    "timestamp": "2026-12-22T05:56:57.898483",
     "messages": [
         {
             "source": "twitter",
@@ -7153,6 +7153,21 @@
             "message_id": "2134989855704949007",
             "photos": [
                 "https://pbs.twimg.com/media/HaEB9ERb0AA6j1K.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\u2620\ufe0f @CashmereLabs is the great example for worst project\n\n\ud83e\udd37They extracted in multiple layers\n\n\ud83e\uddd1\u200d\ud83c\udf3eFarm community for years\n\n\ud83c\udfe0Did Founding Barn Sale\n\ud83d\udc65Total supply 1000\n\ud83e\udee0But Could only sell 520\n\n\ud83e\ude82Announce Airdrop\n\u26fdBut u need to pay fee to claim\n\ud83d\udcb5Min $10\n\n\ud83d\uddbc\ufe0fNFT holders got 40K https://t.co/4IAfGngIRy",
+            "translated_text": "\u2620\ufe0f @CashmereLabs memang contoh projek paling teruk\n\n\ud83e\udd37Mereka ambil untung berlapis-lapis\n\n\ud83e\uddd1\u200d\ud83c\udf3eKumpul komuniti tani bertahun-tahun\n\n\ud83c\udfe0Buat jualan Founding Barn Sale\n\ud83d\udc65Jumlah bekalan 1000\n\ud83e\udee0Tapi cuma dapat jual 520 sahaja\n\n\ud83e\ude82Buat pengumuman Airdrop\n\u26fdTapi kena bayar yuran untuk tuntut\n\ud83d\udcb5Minimum $10\n\n\ud83d\uddbc\ufe0fPemegang NFT dapat 40K https://t.co/4IAfGngIRy",
+            "date": "Tue Dec 22 04:37:47 +0000 2026",
+            "message_id": "2135233314680455299",
+            "photos": [
+                "https://pbs.twimg.com/media/HaHfXXEaYAAKHW6.jpg",
+                "https://pbs.twimg.com/media/HaHfX0va8AEmcHX.jpg",
+                "https://pbs.twimg.com/media/HaHfYTXakAAQyX1.jpg"
             ]
         }
     ]
