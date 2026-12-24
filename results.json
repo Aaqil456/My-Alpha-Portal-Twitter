@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T21:07:56.637523",
+    "timestamp": "2026-12-24T05:22:50.101933",
     "messages": [
         {
             "source": "twitter",
@@ -7205,6 +7205,19 @@
             "message_id": "2135733642140045721",
             "photos": [
                 "https://pbs.twimg.com/media/HaOmbPhbwAAo3bg.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udca5 @arcus_xyz S2 week 12 points distributed\n\n\ud83d\udd17 https://t.co/Hf6RN1XCwb\n\ud83d\udcf8Check &amp; post ur screenshot\n\n\ud83d\ude0127 weeks to TGE\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/kq3XCmgTQK",
+            "translated_text": "\ud83d\udca5 @arcus_xyz S2 minggu 12 mata dah diagihkan\n\n\ud83d\udd17 https://t.co/Hf6RN1XCwb\n\ud83d\udcf8Semak &amp; muat naik screenshot anda\n\n\ud83d\ude0127 minggu lagi untuk TGE\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/kq3XCmgTQK",
+            "date": "Thu Dec 24 04:35:50 +0000 2026",
+            "message_id": "2135957601171243270",
+            "photos": [
+                "https://pbs.twimg.com/media/HaRyHEDbUAAZ7tQ.jpg"
             ]
         }
     ]
