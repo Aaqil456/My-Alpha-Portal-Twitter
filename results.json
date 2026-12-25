@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-25T05:05:45.889548",
+    "timestamp": "2026-12-25T15:31:47.647508",
     "messages": [
         {
             "source": "twitter",
@@ -7245,6 +7245,19 @@
             "photos": [
                 "https://pbs.twimg.com/media/HaW-HWGa4AIUD9r.jpg",
                 "https://pbs.twimg.com/media/HaW-Ht5aEAAMbuG.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\u2620\ufe0fAnother day another CEX exploit\n\n\ud83e\udea6 @coinbase\n\ud83d\udcb0Impacted Funds - $80M\n\n\ud83e\udd77Exploit Season continues with full swing\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/glGSPKVvB5",
+            "translated_text": "\u2620\ufe0fSatu lagi hari, satu lagi kes penggodaman CEX\n\n\ud83e\udea6 @coinbase\n\ud83d\udcb0Dana terjejas - $80 Juta\n\n\ud83e\udd77Musim penggodaman terus berleluasa\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/glGSPKVvB5",
+            "date": "Fri Dec 25 14:04:15 +0000 2026",
+            "message_id": "2136463034923233645",
+            "photos": [
+                "https://pbs.twimg.com/media/HaY9zgVa0AAFeWy.jpg"
             ]
         }
     ]
