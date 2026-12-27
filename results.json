@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26T14:45:18.994880",
+    "timestamp": "2026-12-27T04:52:27.199566",
     "messages": [
         {
             "source": "twitter",
@@ -7284,6 +7284,19 @@
             "message_id": "2136801954689069210",
             "photos": [
                 "https://pbs.twimg.com/media/HadyC7wasAA2NJH.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\u2620\ufe0fAnother day another compromise\n\n\ud83e\udd77 @LidoFinance node operator Launchnodes suffered an infrastructure breach\n\u274cNo fund loss\n\n\ud83e\udd14But what happened &amp; why is it critical?\n\n\ud83c\udfe6Lido is the largest Liquid staking token of $ETH\n\ud83d\udce5Lido stake $ETH via multiple node operators\n\ud83d\udcb8Distribute https://t.co/P6RjRke0Ar",
+            "translated_text": "\u2620\ufe0fSatu lagi hari, satu lagi kes pencerobohan\n\n\ud83e\udd77 Operator nod @LidoFinance, Launchnodes, telah mengalami pencerobohan infrastruktur\n\u274cTiada dana yang hilang\n\n\ud83e\udd14Tapi apa yang sebenarnya berlaku &amp; kenapa ia penting?\n\n\ud83c\udfe6Lido ialah token staking cair $ETH yang paling besar\n\ud83d\udce5Lido membuat stake $ETH melalui pelbagai operator nod\n\ud83d\udcb8Agihkan https://t.co/P6RjRke0Ar",
+            "date": "Sun Dec 27 04:34:12 +0000 2026",
+            "message_id": "2137044352593711199",
+            "photos": [
+                "https://pbs.twimg.com/media/HahOgoubgAAh-Q5.jpg"
             ]
         }
     ]
