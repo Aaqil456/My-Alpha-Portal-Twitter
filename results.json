@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28T18:44:36.483566",
+    "timestamp": "2026-12-29T06:24:31.582306",
     "messages": [
         {
             "source": "twitter",
@@ -7323,6 +7323,19 @@
             "message_id": "2137467850784964625",
             "photos": [
                 "https://pbs.twimg.com/tweet_video_thumb/HanPq6fawAEC19K.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\udc40 Fear &amp; Greed Index back to 13\n\n\ud83e\udef5Did u buy fear?\n\ud83e\udd14What did u buy? Let me know in comments section\n\n\ud83e\udd0fI did, little $ETH when index was 2\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/Tenwd3IGHv",
+            "translated_text": "\ud83d\udc40 Fear &amp; Greed Index turun balik ke 13\n\n\ud83e\udef5Ada ke korang beli masa pasaran takut tadi?\n\ud83e\udd14Apa yang korang beli? Cuba kongsi dekat ruangan komen\n\n\ud83e\udd0fSaya ada beli sikit $ETH masa index kat 2\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/Tenwd3IGHv",
+            "date": "Tue Dec 29 04:37:02 +0000 2026",
+            "message_id": "2137769838970089477",
+            "photos": [
+                "https://pbs.twimg.com/media/HariVb8a8AAGLL0.jpg"
             ]
         }
     ]
