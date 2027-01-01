@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31T05:32:26.363969",
+    "timestamp": "2027-01-01T05:53:28.041457",
     "messages": [
         {
             "source": "twitter",
@@ -7375,6 +7375,19 @@
             "message_id": "2138495858618638611",
             "photos": [
                 "https://pbs.twimg.com/media/Ha12pWEacAAheQv.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\ud83d\ude09Survived another crypto year, ready for the next adventure\n\n\ud83c\udf89Happy new year 2027, let's hope for a green year https://t.co/LnuGmKXMVT",
+            "translated_text": "\ud83d\ude09Dah berjaya harungi satu lagi tahun crypto, bersedia untuk pengembaraan seterusnya\n\n\ud83c\udf89Selamat tahun baru 2027, jom harapkan tahun yang hijau https://t.co/LnuGmKXMVT",
+            "date": "Fri Jan 01 02:38:06 +0000 2027",
+            "message_id": "2138827072323871064",
+            "photos": [
+                "https://pbs.twimg.com/tweet_video_thumb/Ha6j4MAagAAhHMZ.jpg"
             ]
         }
     ]
