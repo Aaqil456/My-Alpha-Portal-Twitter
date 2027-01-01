@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01T05:53:28.041457",
+    "timestamp": "2027-01-01T16:28:03.213560",
     "messages": [
         {
             "source": "twitter",
@@ -7388,6 +7388,19 @@
             "message_id": "2138827072323871064",
             "photos": [
                 "https://pbs.twimg.com/tweet_video_thumb/Ha6j4MAagAAhHMZ.jpg"
+            ]
+        },
+        {
+            "source": "twitter",
+            "channel_link": "https://x.com/CryptoTeluguO",
+            "channel_type": "crypto info twitter",
+            "twitter_username": "CryptoTeluguO",
+            "original_text": "\u2620\ufe0fAnother day another exploit\n\n\ud83e\udea6 @RelayProtocol\n\ud83d\udcb0Fund loss ~$10M\n\n\u2705As per project No user funds at risk\n\ud83e\udd14R they team funds?\n\n\ud83d\udcc5More exploits in 2027\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/TjPfi2gNWu",
+            "translated_text": "\u2620\ufe0fSatu lagi hari, satu lagi kes *exploit*\n\n\ud83e\udea6 @RelayProtocol\n\ud83d\udcb0Kerugian dana sekitar ~$10M\n\n\u2705Menurut pihak projek, tiada dana pengguna yang terjejas\n\ud83e\udd14Adakah itu dana pasukan mereka sendiri?\n\n\ud83d\udcc5Lebih banyak *exploit* pada tahun 2027\n\n\ud83d\udc99Like\n\ud83d\udd01RT https://t.co/TjPfi2gNWu",
+            "date": "Fri Jan 01 09:15:45 +0000 2027",
+            "message_id": "2138927143811953134",
+            "photos": [
+                "https://pbs.twimg.com/media/Ha7-5bXa0AAfuuU.jpg"
             ]
         }
     ]
